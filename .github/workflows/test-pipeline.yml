@@ -1,0 +1,11 @@
+name: Test Pipeline
+
+on:
+  pull-request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+  test:
+  deploy:
